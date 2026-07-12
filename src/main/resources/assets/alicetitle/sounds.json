@@ -1,0 +1,10 @@
+{
+  "title_music": {
+    "sounds": [
+      {
+        "name": "alicetitle:title",
+        "stream": true
+      }
+    ]
+  }
+}
